@@ -1,35 +1,35 @@
-Developed By: Simon_Flash  
+TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)  
 Current Version: 1.2.0  
-Status: Active -> new features and updates are in development
+Status: Active -> new features and updates are in development  
 
 ***
 
 ## Command List
 `/TriviaQuest`: Opens the in-game command documentation  
-`/TriviaQuest AnswerTrivia <Answer>`: Answers a trivia question with `Answer` 
-`/TriviaQuest DisablePack <Pack>`: Prevents `Pack` trivia from being added to the pool
+`/TriviaQuest AnswerTrivia <Answer>`: Answers a trivia question with `Answer`  
+`/TriviaQuest DisablePack <Pack>`: Prevents `Pack` trivia from being added to the pool  
 `/TriviaQuest EnablePack <Pack>`: Allows `Pack` trivia to be added to the pool  
 `/TriviaQuest PostTrivia`: Posts a trivia from the pool  
 `/TriviaQuest ReloadTrivia`: Reloads the trivia pool  
-`/TriviaQuest StartTrivia`: Starts the integrated trivia runner 
-`/TriviaQuest StopTrivia`: Stops the integrated trivia runner
+`/TriviaQuest StartTrivia`: Starts the integrated trivia runner  
+`/TriviaQuest StopTrivia`: Stops the integrated trivia runner  
 
 If you'd like more control over TriviaQuest, try using `PostTrivia` with [CmdCalendar](https://github.com/SimonFlash/CmdCalendar/wiki)
 
 ***
 
 ## Permission List
-`triviaquest.base`: Gives access to `/TriviaQuest` (required for commands)
-`triviaquest.answer`: Gives access to answering trivia
-->`triviaquest.answer.command`: Gives access to `AnswerTrivia`
-->`triviaquest.answer.chat`: Gives access to chat parsing for answers
-`triviaquest.packs`: Gives access to trivia pack commands
-->`triviaquest.packs.enable`: Gives access to `EnablePack`  
+`triviaquest.base`: Gives access to `/TriviaQuest` (required for commands)  
+`triviaquest.answer`: Gives access to answering trivia  
+->`triviaquest.answer.command`: Gives access to `AnswerTrivia`  
+->`triviaquest.answer.chat`: Gives access to chat parsing for answers  
+`triviaquest.packs`: Gives access to trivia pack commands  
 ->`triviaquest.packs.disable`: Gives access to `DisablePack`  
-`triviaquest.trivia`: Gives access to trivia administration commands
-->`triviaquest.trivia.post`: Gives access to `CreateTask`  
+->`triviaquest.packs.enable`: Gives access to `EnablePack`  
+`triviaquest.trivia`: Gives access to trivia administration commands  
+->`triviaquest.trivia.post`: Gives access to `PostTrivia`  
 ->`triviaquest.trivia.reload`: Gives access to `ReloadTrivia`  
-`triviaquest.run`: Gives access to trivia activation commands 
+`triviaquest.run`: Gives access to trivia activation commands   
 ->`triviaquest.run.start`: Gives access to `StartTrivia`  
 ->`triviaquest.run.stop`: Gives access to `StopTrivia`  
 

@@ -1,6 +1,6 @@
-TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)
-Current Version: 1.3.0
-Status: Suspended -> Updates limited to fixing bugs/issues
+TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)  
+Current Version: 1.3.0  
+Status: Suspended -> Updates limited to fixing bugs/issues  
 
 ***
 

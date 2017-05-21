@@ -1,6 +1,6 @@
-TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.2.0  
-Status: Active -> new features and updates are in development
+TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)
+Current Version: 1.3.0
+Status: Suspended -> Updates limited to fixing bugs/issues
 
 ***
 
@@ -21,4 +21,4 @@ Ever want to spice up your server? Enter TriviaQuest: a new way for players to h
 
 ## Wiki Pages
 
-Coming Soon™
+[Documentation](https://github.com/SimonFlash/TriviaQuest/wiki/Documentation)

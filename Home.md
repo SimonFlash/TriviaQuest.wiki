@@ -1,6 +1,6 @@
-TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)
-Current Version: 1.3.0
-Status: Suspended -> Updates limited to fixing bugs/issues
+TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)  
+Current Version: 2.0.0  
+Status: Active -> New features and updates are in development  
 
 ***
 
@@ -15,10 +15,11 @@ Status: Suspended -> Updates limited to fixing bugs/issues
 
 ## Description
 
-Ever want to spice up your server? Enter TriviaQuest: a new way for players to have fun by competing head-to-head in trivia questions for cool rewards and bragging rights. TriviaQuest is completely customizable and even parses chat answers, so it's super easy to work with and perfect for any server looking to keep players entertained or for just a good laugh.
+TriviaQuest is quite simple in theory, but does it's job amazingly well. If you're looking for a way to spice up your server with some friendly-ish competition, then look no further.
 
 ***
 
 ## Wiki Pages
 
-[Documentation](https://github.com/SimonFlash/TriviaQuest/wiki/Documentation)
+[Configuration](https://github.com/SimonFlash/TriviaQuest/wiki/Configuration)  
+[Documentation](https://github.com/SimonFlash/TriviaQuest/wiki/Documentation)  

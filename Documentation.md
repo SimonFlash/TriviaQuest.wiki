@@ -1,5 +1,5 @@
 TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 2.0.0 
+Current Version: 2.0.1  
 Status: Active -> New features and updates are in development
 
 ***
@@ -55,7 +55,7 @@ Asks the next trivia question from the pool. Questions are selected in a random 
 
 ### ToggleRunner
 Usage: `/TriviaQuest ToggleRunner`  
-Aliases: `Toggle`, `tr`
+Aliases: `Toggle`, `tr`  
 Permission: `triviaquest.togglerunner.base`  
 
 Toggles the integrated trivia runner. Trivia will be automatically posted based on the config value `config:trivia-interval` after a trivia question finished (or the command is run). Trivia may still be posted using `PostTrivia` at any time. If a trivia question is in progress when the runner activates, a new question will not be posted and the runner will reset.

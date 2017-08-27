@@ -1,5 +1,5 @@
 TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 2.0.0  
+Current Version: 2.0.1  
 Status: Active -> New features and updates are in development  
 
 ***

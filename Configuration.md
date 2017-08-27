@@ -1,5 +1,5 @@
 TriviaQuest - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 2.0.0  
+Current Version: 2.0.1  
 Status: Active -> New features and updates are in development    
 
 ***
@@ -25,6 +25,9 @@ The number of players that must be online for all trivia questions to give rewar
 
 ### config -> enable-trivia-count=int
 The number of players that must be online for the runner to post trivia questions. Does not check for AFK players.
+
+### config -> show-answers=boolean
+Whether or not to display answers after the trivia question.
 
 ### config -> trivia-interval=int
 The interval between trivia questions using the integrating runner.
